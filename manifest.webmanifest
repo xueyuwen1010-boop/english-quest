@@ -1,0 +1,16 @@
+{
+  "name": "English Quest｜英语听说30天闯关",
+  "short_name": "English Quest",
+  "description": "可理解性输入、听力适应、口语输出与商务英语30天闯关计划。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f7fa",
+  "theme_color": "#173452",
+  "icons": [
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ],
+  "id": "./"
+}
