@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#172f4d" />
+<meta name="description" content="英语听说30天闯关计划：可理解性输入、口音适应、即时表达和商务场景练习。" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="icon" href="./icons/icon-192.png" />
+<link rel="apple-touch-icon" href="./icons/icon-192.png" />
+<title>English Quest｜英语听说30天闯关</title>
+<style>
+:root{--navy:#173452;--navy2:#234d72;--blue:#3779bd;--blue-soft:#eaf3fb;--mint:#238365;--mint-soft:#e8f5ef;--gold:#bd8732;--gold-soft:#fbf3e5;--ink:#172536;--muted:#657487;--line:#e2e9f0;--paper:#f4f7fa;--white:#fff;--shadow:0 12px 35px rgba(24,48,74,.08);--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}button,input{font:inherit}button{cursor:pointer}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.app{max-width:1180px;margin:0 auto;padding:18px 18px 56px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em}.brand-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#214a70,#2e7e9d);display:grid;place-items:center;color:#fff;font-weight:900;box-shadow:0 7px 18px #183b5b38}.top-actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:0;border-radius:11px;padding:9px 13px;background:var(--navy);color:#fff;font-weight:700;font-size:13px}.btn:hover{filter:brightness(1.08)}.btn.light{background:#e8eef4;color:#34485d}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--muted)}.btn.gold{background:#9a6b24;color:#fff}.hero{background:radial-gradient(circle at 90% 12%,#416d8f 0,transparent 36%),linear-gradient(125deg,#142d48,#234e73);color:#fff;border-radius:24px;padding:25px 28px;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:210px;height:210px;right:-80px;bottom:-130px;border:1px solid #ffffff22;border-radius:50%;box-shadow:0 0 0 25px #ffffff08,0 0 0 55px #ffffff06}.eyebrow{font-size:11px;letter-spacing:.15em;opacity:.72;font-weight:800}.hero-main{display:flex;justify-content:space-between;align-items:flex-start;gap:22px;position:relative;z-index:1}.hero h1{font-size:clamp(25px,4vw,35px);line-height:1.18;margin:8px 0}.hero p{max-width:720px;color:#dce8f3;margin:0;font-size:14px}.date-pill{white-space:nowrap;border:1px solid #ffffff40;background:#ffffff12;padding:10px 13px;border-radius:14px;font-size:12px;color:#e5eff8}.date-pill b{display:block;color:#fff;font-size:15px}.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px;position:relative;z-index:1}.metric{background:#ffffff13;border:1px solid #ffffff20;border-radius:13px;padding:10px 12px}.metric strong{font-size:21px;display:block;line-height:1.2}.metric span{font-size:11px;color:#d6e4f1}.overall-progress{margin-top:14px;position:relative;z-index:1}.progress-head{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:#e0ebf4;margin-bottom:6px}.bar{height:9px;background:#dce5ed;border-radius:20px;overflow:hidden}.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4eb995,#a7ddc7);border-radius:20px;transition:width .25s}.hero .bar{background:#ffffff25}.today-strip{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:14px;box-shadow:var(--shadow)}.today-left{display:flex;align-items:center;gap:12px}.today-icon{width:42px;height:42px;border-radius:13px;background:var(--gold-soft);color:var(--gold);display:grid;place-items:center;font-size:21px}.today-left strong{display:block}.today-left small{color:var(--muted);font-size:12px}.week-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 12px}.week-tab{border:1px solid var(--line);background:#fff;border-radius:15px;text-align:left;padding:13px 14px;color:var(--ink);box-shadow:0 4px 14px #19385408;transition:.16s}.week-tab:hover{transform:translateY(-1px);border-color:#9bb7d2}.week-tab.active{background:var(--blue-soft);border-color:#8eb5d9;box-shadow:inset 0 0 0 1px #8eb5d9}.week-tab .wk{display:block;color:var(--blue);font-size:11px;font-weight:800}.week-tab b{display:block;font-size:14px;margin:2px 0}.week-tab small{color:var(--muted);font-size:11px}.week-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin:20px 0 13px}.week-head h2{font-size:22px;margin:0}.week-head p{margin:4px 0 0;color:var(--muted);font-size:13px}.week-progress{min-width:145px;max-width:210px;width:22%}.week-progress small{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-bottom:5px}.week-layout{display:grid;grid-template-columns:minmax(260px,.88fr) minmax(0,1.5fr);gap:14px;align-items:start}.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.day-list{padding:13px}.panel-title{font-size:13px;color:var(--muted);font-weight:800;margin:2px 3px 10px}.day-card{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 10px;border:1px solid transparent;border-radius:13px;background:#f8fafc;margin:6px 0;color:var(--ink)}.day-card:hover{background:#f0f5f9}.day-card.selected{background:var(--blue-soft);border-color:#a9c6e2}.day-card.today{box-shadow:inset 3px 0 0 var(--gold)}.day-number{width:36px;height:36px;flex:0 0 36px;border-radius:11px;background:#e8eef4;display:grid;place-items:center;font-size:12px;font-weight:800;color:#526579}.day-card.complete .day-number{background:var(--mint-soft);color:var(--mint)}.day-info{min-width:0;flex:1}.day-info b{font-size:13px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.day-info small{color:var(--muted);font-size:11px;display:block}.day-status{font-size:10px;border-radius:20px;padding:3px 7px;background:#edf1f5;color:var(--muted);white-space:nowrap}.day-status.now{background:var(--gold-soft);color:#8b6125}.day-status.done{background:var(--mint-soft);color:var(--mint)}.detail{padding:19px}.detail-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.detail-kicker{font-size:11px;color:var(--blue);font-weight:850;letter-spacing:.08em}.detail h3{font-size:21px;line-height:1.3;margin:4px 0 5px}.detail-sub{font-size:12px;color:var(--muted)}.pill{border-radius:30px;padding:5px 9px;font-size:11px;font-weight:800;background:var(--blue-soft);color:var(--blue);white-space:nowrap}.pill.gold{background:var(--gold-soft);color:#936523}.pill.green{background:var(--mint-soft);color:var(--mint)}.objective{background:#f4f8fb;border-left:3px solid var(--blue);padding:11px 13px;border-radius:0 11px 11px 0;margin:15px 0;font-size:13px}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mini-card{border:1px solid var(--line);border-radius:13px;padding:12px;background:#fff}.mini-card h4{font-size:12px;margin:0 0 6px;color:var(--muted)}.mini-card p{font-size:13px;margin:0}.resource-card{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid #dbe7f2;background:#f5f9fd;border-radius:13px;padding:12px 13px;margin:12px 0}.resource-card b{display:block;font-size:13px}.resource-card small{display:block;color:var(--muted);font-size:11px;margin-top:2px}.resource-card .btn{flex:0 0 auto}.checklist{margin-top:15px}.checklist h4{font-size:13px;margin:0 0 8px}.check-row{display:flex;align-items:flex-start;gap:10px;padding:10px 9px;border-top:1px solid #eef1f4;font-size:13px}.check-row input{margin:3px 0 0;accent-color:var(--mint);width:17px;height:17px;flex:0 0 auto}.check-row span{flex:1}.check-row small{display:block;color:var(--muted);font-size:11px}.xp-label{font-size:11px;font-weight:800;color:var(--gold);white-space:nowrap}.day-xp{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:13px}.day-xp strong{font-size:17px;color:var(--mint)}.tip{font-size:12px;color:var(--muted);margin:10px 0 0}.boss{margin-top:14px;padding:15px 16px;background:#fff9ed;border:1px solid #f0dfbf;border-radius:15px;display:flex;align-items:center;gap:12px}.boss-icon{font-size:23px}.boss-main{flex:1}.boss-main b{font-size:13px}.boss-main p{font-size:12px;color:#796647;margin:2px 0 0}.boss input{width:19px;height:19px;accent-color:var(--gold)}.resource-shelf{margin-top:16px}.resource-shelf summary{cursor:pointer;color:var(--muted);font-size:12px;font-weight:800}.resource-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:10px}.resource-link{display:block;border:1px solid var(--line);background:#fff;border-radius:12px;padding:11px}.resource-link b{font-size:12px;display:block;color:var(--ink)}.resource-link small{font-size:11px;color:var(--muted)}.settings{margin-top:16px}.settings summary{cursor:pointer;font-size:12px;font-weight:800;color:var(--muted)}.settings-content{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:12px}.settings-content label{font-size:12px;color:var(--muted)}.settings-content input[type=date]{border:1px solid var(--line);border-radius:9px;padding:7px 9px;color:var(--ink)}.foot{font-size:11px;color:var(--muted);text-align:center;margin-top:24px}.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#183650;color:#fff;padding:10px 14px;border-radius:12px;font-size:12px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}.toast.show{opacity:1}.empty{text-align:center;color:var(--muted);padding:35px 18px}.hidden{display:none!important}.boss-box{margin-top:16px;padding:17px;background:#fff9ed;border:1px solid #f0dfbf;border-radius:16px}.boss-head{display:flex;gap:12px;align-items:flex-start}.boss-head .boss-icon{font-size:26px}.boss-box h3{margin:0;font-size:17px}.boss-box p{margin:3px 0;color:#796647;font-size:13px}.boss-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.prompt{width:100%;min-height:185px;border:1px solid #e4d6bb;border-radius:12px;padding:12px;font:13px/1.55 inherit;background:#fffdf8;color:#344}.boss-result{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}.boss-result input{width:76px;border:1px solid #ddcfb3;border-radius:8px;padding:7px}.extra-box{margin-top:16px;border:1px solid #cfe3d9;background:#f4fbf7;border-radius:15px;padding:14px}.extra-box h4{margin:0 0 5px;color:#23694f}.extra-item{display:flex;gap:9px;align-items:flex-start;padding:8px 0;border-top:1px solid #e0eee7;font-size:13px}.extra-item input{margin-top:4px;accent-color:var(--mint)}.extra-item span{flex:1}.extra-xp{font-size:11px;color:var(--mint);font-weight:800}.challenge-note{font-size:12px;color:var(--muted);margin-top:8px}
+@media(max-width:820px){.week-layout{grid-template-columns:1fr}.day-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.panel-title{grid-column:1/-1}.day-card{margin:2px 0}.hero-main{display:block}.date-pill{display:inline-block;margin-top:13px}.week-nav{gap:7px}.week-tab{padding:10px 9px}.week-tab b{font-size:12px}.week-tab small{font-size:10px}.hero-stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.app{padding:12px 11px 36px}.topbar{align-items:flex-start}.brand{font-size:13px}.top-actions .btn{font-size:11px;padding:8px 9px}.hero{padding:20px 18px;border-radius:19px}.hero p{font-size:12px}.hero-stats{gap:7px}.metric{padding:9px}.metric strong{font-size:18px}.metric span{font-size:10px}.today-strip{align-items:flex-start;padding:11px}.today-strip .btn{padding:8px 10px;font-size:11px}.week-nav{grid-template-columns:repeat(2,1fr)}.week-head{align-items:center}.week-head h2{font-size:19px}.week-progress{width:34%;min-width:110px}.day-list{grid-template-columns:1fr}.detail{padding:15px}.detail-grid{grid-template-columns:1fr}.resource-card{align-items:flex-start;flex-direction:column}.resource-card .btn{align-self:stretch;text-align:center}.resource-links{grid-template-columns:1fr}.score{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="topbar">
+    <div class="brand"><div class="brand-mark">EQ</div><span>ENGLISH QUEST <span style="color:var(--muted);font-weight:500">/ 听说训练</span></span></div>
+    <div class="top-actions">
+      <button class="btn light" id="installBtn" hidden>安装应用</button>
+      <button class="btn ghost" id="exportBtn">备份进度</button>
+      <button class="btn ghost" id="importBtn">恢复进度</button>
+      <input type="file" id="importFile" accept="application/json" hidden />
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="hero-main">
+      <div>
+        <div class="eyebrow">LISTEN · UNDERSTAND · SPEAK · CONNECT</div>
+        <h1>英语听说 30 天闯关</h1>
+        <p>整合 Volka、Easy English、Business English Podcast / Pod、VOA 和 BBC：先理解，再适应真实对话，最后迁移到光伏销售沟通。每天只攻克一个小关卡。</p>
+      </div>
+      <div class="date-pill"><span>设备本地日期</span><b id="localDateText">—</b><span id="timezoneText">按当前设备时区计算</span></div>
+    </div>
+    <div class="hero-stats">
+      <div class="metric"><strong id="levelText">Lv.1 起步者</strong><span>当前等级</span></div>
+      <div class="metric"><strong id="totalXp">0 XP</strong><span>累计经验值</span></div>
+      <div class="metric"><strong id="completedText">0 / 30</strong><span>已通关天数</span></div>
+      <div class="metric"><strong id="streakText">0 天</strong><span>当前连续通关</span></div>
+    </div>
+    <div class="overall-progress">
+      <div class="progress-head"><span>30天总进度</span><b id="overallLabel">0%</b></div>
+      <div class="bar"><i id="overallBar"></i></div>
+    </div>
+  </header>
+
+  <div class="today-strip">
+    <div class="today-left"><div class="today-icon">✦</div><div><strong id="todayTitle">正在读取今日关卡…</strong><small id="todaySubtitle">首次打开当天自动作为 Day 1</small></div></div>
+    <button class="btn" id="goTodayBtn">进入今日关卡 →</button>
+  </div>
+
+  <nav class="week-nav" id="weekNav" aria-label="选择训练周">
+    <button class="week-tab" data-week="0"><span class="wk">WEEK 01</span><b>听觉适应</b><small>Day 1–7 · 理解为先</small></button>
+    <button class="week-tab" data-week="1"><span class="wk">WEEK 02</span><b>即时表达</b><small>Day 8–14 · 开始开口</small></button>
+    <button class="week-tab" data-week="2"><span class="wk">WEEK 03</span><b>口音适应</b><small>Day 15–21 · 换说话者</small></button>
+    <button class="week-tab" data-week="3"><span class="wk">WEEK 04</span><b>实战通关</b><small>Day 22–30 · 综合交流</small></button>
+  </nav>
+
+  <main>
+    <div class="week-head">
+      <div><h2 id="weekTitle">第一周｜听觉适应</h2><p id="weekDesc">先听懂句子和对话，建立声音与意思之间的直接联系。</p></div>
+      <div class="week-progress"><small><span>本周进度</span><b id="weekProgressText">0 / 7</b></small><div class="bar"><i id="weekProgressBar"></i></div></div>
+    </div>
+    <div class="week-layout">
+      <section class="panel day-list" aria-label="本周每日关卡">
+        <div class="panel-title">本周关卡 · 点击日期切换任务</div>
+        <div id="dayList"></div>
+      </section>
+      <section class="panel detail" id="dayDetail" aria-live="polite">
+        <div class="empty">选择左侧某一天，查看当天学习任务。</div>
+      </section>
+    </div>
+    <section class="boss-box" id="bossPanel">
+      <div class="boss-head"><div class="boss-icon">🏆</div><div><h3 id="bossTitle">本周 BOSS 挑战</h3><p id="bossDesc">完成真实对练后，根据反馈记录成绩。</p></div></div>
+      <div class="boss-actions"><button class="btn gold" id="copyBossPrompt">复制本周挑战提示词</button><a class="btn light" href="https://chatgpt.com/" target="_blank" rel="noopener">打开 ChatGPT 对练 ↗</a></div>
+      <textarea class="prompt" id="bossPrompt" readonly aria-label="本周BOSS挑战提示词"></textarea>
+      <div class="boss-result"><label style="font-size:12px">我的评分（/10） <input type="number" id="bossScore" min="0" max="10" step="1" placeholder="例如8"></label><button class="btn" id="saveBossResult">记录通关 +10 XP</button><span class="pill" id="bossStatus">尚未挑战</span></div>
+      <p class="challenge-note">挑战方式：复制提示词 → 打开 ChatGPT → 粘贴并开始语音/文字对练。结束后让我按评分标准反馈；达到7/10即可记录通关。页面不能自动读取另一段 ChatGPT 对话的成绩，因此由你确认并录入分数。</p>
+    </section>
+  </main>
+
+  <details class="resource-shelf">
+    <summary>学习素材库｜5类来源各司其职（点击收起）</summary>
+    <div class="objective" style="margin:10px 0 12px"><b>为什么不只学 Volka？</b><br>Volka 用来建立可理解性输入；Easy English 提供带英文字幕的真实对话；Business English Podcast / Business English Pod 负责工作与谈判语境；VOA 用于适度的美式英语与职场补充。每天只练当天指定的一段，不需要把所有频道刷完。</div>
+    <div class="resource-links">
+      <a class="resource-link" href="https://www.youtube.com/@VolkaEnglish" target="_blank" rel="noopener"><b>Volka English｜可理解性输入</b><small>核心输入：清晰、较慢、语境支持；适合直接理解与复述。频道与慢速播客持续更新。</small></a>
+      <a class="resource-link" href="https://www.youtube.com/@EasyEnglishVideos" target="_blank" rel="noopener"><b>Easy English｜真实对话与街访</b><small>真实人物、英国英语、英文字幕；Super Easy 系列较慢，Street Interviews 更自然。</small></a>
+      <a class="resource-link" href="https://www.youtube.com/watch?v=j1fh6RTIxx4" target="_blank" rel="noopener"><b>Easy English 231｜Conversations and Vocabulary for WORK</b><small>9分28秒；工作场景对话，适合切成4–5分钟练习。</small></a>
+      <a class="resource-link" href="https://www.youtube.com/watch?v=mgYE-v02kds" target="_blank" rel="noopener"><b>Easy English 232｜Real Phone Conversations</b><small>12分09秒；电话真实交流，适合练听辨与电话回应。</small></a>
+      <a class="resource-link" href="https://www.youtube.com/@BusinessEnglishPodcast-MS" target="_blank" rel="noopener"><b>Business English Podcast｜YouTube B1–B2</b><small>职场表达、会议、电话、谈判与工厂生产主题；以讲解和情景示范为主。</small></a>
+      <a class="resource-link" href="https://www.youtube.com/watch?v=Knf51QL6_iU" target="_blank" rel="noopener"><b>Production English｜Factory & Manufacturing</b><small>28分23秒；质量缺陷、停线、lead time、产能与生产安排，和光伏供应链工作高度相关。</small></a>
+      <a class="resource-link" href="https://www.youtube.com/watch?v=mnfDnWYEchE" target="_blank" rel="noopener"><b>English for Negotiations｜4 Real Business Deals</b><small>21分22秒；价格、交期、供应商订单谈判，适合练客户压价场景。</small></a>
+      <a class="resource-link" href="https://www.businessenglishpod.com/" target="_blank" rel="noopener"><b>Business English Pod｜独立的专业课程网站</b><small>不是上面的 YouTube 频道；600+职场课程，适合中高级学习者，包含会议、电话、销售与谈判。</small></a>
+      <a class="resource-link" href="https://www.businessenglishpod.com/2020/05/10/business-english-bep-358-english-for-purchasing-4-negotiating-terms-price/" target="_blank" rel="noopener"><b>Business English Pod BEP 358｜Negotiating Terms</b><small>采购谈判对话，涉及价格、交付、质量与条款；页面可听音频，完整PDF文字稿和测验为会员资源。</small></a>
+      <a class="resource-link" href="https://learningenglish.voanews.com/p/6765.html" target="_blank" rel="noopener"><b>VOA Let’s Learn English Level 2｜中级</b><small>美国英语教师设计的中级视频课程；有对话文本和听力测验，课程内容较早但仍可使用。</small></a>
+      <a class="resource-link" href="https://learningenglish.voanews.com/z/6020" target="_blank" rel="noopener"><b>VOA English on the Job｜职场英语</b><small>VOA 专门面向工作场景的系列；用于补充职场表达和美国英语听力。</small></a>
+      <a class="resource-link" href="https://learningenglish.voanews.com/podcasts" target="_blank" rel="noopener"><b>VOA Learning English Podcast｜慢速补充</b><small>词汇受控、语速慢于普通广播；适合偶尔热身，不建议作为主要真实语速训练。</small></a>
+      <a class="resource-link" href="https://www.bbclearningenglish.org/programme/office-english" target="_blank" rel="noopener"><b>BBC Office English｜中级职场英语</b><small>客户管理、交期、物流与职场沟通，作为后段实战材料。</small></a>
+    </div>
+    <p class="tip">建议素材占比：Volka 约30%（理解基础）｜Easy English 约25%（自然口语）｜商务材料约30%（工作迁移）｜VOA/BBC 约15%（补充与复盘）。这是训练分工，不是硬性配额。每段视频只学3–5分钟，其他部分按任务说明使用。</p>
+  </details>
+
+  <details class="settings">
+    <summary>计划设置｜开始日期、进度备份与安装说明</summary>
+    <div class="settings-content">
+      <label for="startDateInput">Day 1 开始日期（按设备本地日期）</label>
+      <input type="date" id="startDateInput" />
+      <button class="btn light" id="saveStartDate">调整开始日期</button>
+      <button class="btn ghost" id="resetPlan">重置整个计划</button>
+      <span class="tip" style="margin:0">第一次打开时，今天自动记为 Day 1。调整开始日期会重新映射每天的日历日期，但保留已完成记录。</span>
+    </div>
+    <div class="settings-content" style="display:block">
+      <b style="font-size:13px">手机 / 电脑安装</b>
+      <p class="tip">单独 HTML 文件可直接用浏览器打开。若要像 App 一样安装到主屏幕，需要把 PWA 文件夹部署到 HTTPS 网站后，再用 Chrome / Edge 打开并选择“安装应用”或“添加到主屏幕”。首次加载后，页面外壳可离线打开；YouTube 视频仍需联网。</p>
+      <p class="tip">打卡数据保存在当前浏览器。换手机或浏览器前，先点右上角“备份进度”，在新设备点“恢复进度”。</p>
+    </div>
+  </details>
+  <footer class="foot">English Quest · 30-Day Listening & Speaking Plan · 视频内容与访问权限由原平台决定；训练进度保存在本机浏览器。</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const videos={
+ slow:{title:'Volka English · Slow English Podcast #1',url:'https://www.youtube.com/watch?v=b9OVPcW1gfY',desc:'可理解性输入：清晰、自然、稍慢的英语。',role:'理解基础'},
+ easy:{title:'Volka English · Learn English the EASY way',url:'https://www.youtube.com/watch?v=dwEpmwk6YF8',desc:'用画面和上下文理解内容，减少逐句翻译。',role:'可理解性输入'},
+ real:{title:'Volka English · Two Native Speakers (Ft. Jay)',url:'https://www.youtube.com/watch?v=52PPAI1BNS0',desc:'两位说话者的自然对话，练习听者切换与连续理解。',role:'自然对话'},
+ shadow:{title:'Volka English · Speak With Me and Shadow',url:'https://www.youtube.com/watch?v=kOMoNfxLjQU',desc:'示范跟读、复述和主动表达。',role:'听说转化'},
+ easyWork:{title:'Easy English 231 · Conversations and Vocabulary for WORK',url:'https://www.youtube.com/watch?v=j1fh6RTIxx4',desc:'真实工作话题与自然英国英语；频道为节目提供英文字幕。',role:'真实口语'},
+ easyPhone:{title:'Easy English 232 · Real Phone Conversations',url:'https://www.youtube.com/watch?v=mgYE-v02kds',desc:'电话场景的自然对话，训练不看画面时的理解。',role:'真实口语'},
+ easyStreet:{title:'Easy English · Street Interviews / Conversation Practice',url:'https://www.youtube.com/@EasyEnglishVideos',desc:'从官方频道选择一段陌生街访或双人对话，优先选有英文字幕的内容。',role:'口音适应'},
+ bepNeg:{title:'Business English Podcast · English for Negotiations',url:'https://www.youtube.com/watch?v=mnfDnWYEchE',desc:'B1–B2 职场课程式讲解与模拟谈判，包含供应商订单、价格与交期。',role:'商务谈判'},
+ bepProd:{title:'Business English Podcast · Production English',url:'https://www.youtube.com/watch?v=Knf51QL6_iU',desc:'B1–B2 工厂生产与制造表达：defect、out of spec、lead time、bottleneck、output。',role:'制造业英语'},
+ bizpodTerms:{title:'Business English Pod · BEP 358 Negotiating Terms',url:'https://www.businessenglishpod.com/2020/05/10/business-english-bep-358-english-for-purchasing-4-negotiating-terms-price/',desc:'独立专业课程网站的采购谈判对话，覆盖价格、交付、质量与条款。',role:'商务谈判'},
+ voaBudget:{title:'VOA · Let’s Learn English Level 2 — Lesson 1: Budget Cuts',url:'https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson1/3960391.html',desc:'中级美国英语职场对话（存档课程），有完整文字内容和听力测验。',role:'美式英语'},
+ voaInterview:{title:'VOA · Let’s Learn English Level 2 — Lesson 2: The Interview',url:'https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson-2/3960471.html',desc:'中级职场面试和工作沟通对话（存档课程），有文字稿与听力测验。',role:'美式英语'},
+ voaJob:{title:'VOA · English on the Job',url:'https://learningenglish.voanews.com/z/6020',desc:'VOA 面向职场场景的英语系列，选择一集进行3–5分钟练习。',role:'职场英语'},
+ voaPodcast:{title:'VOA · Learning English Podcast',url:'https://learningenglish.voanews.com/podcasts',desc:'限制词汇、句子较短，语速慢于普通广播；用作辅助热身，不代表自然语速。',role:'慢速补充'},
+ bbcOffice:{title:'BBC Learning English · Office English',url:'https://www.bbclearningenglish.org/programme/office-english',desc:'中级职场英语，适合做表达迁移。',role:'职场英语'},
+ bbcClient:{title:'BBC · Client Management',url:'https://www.bbclearningenglish.org/lesson/office-english-client-management',desc:'客户沟通、理解需求、处理客户问题。',role:'客户沟通'},
+ bbcLogistics:{title:'BBC · Deadlines and Logistics',url:'https://www.bbclearningenglish.org/lesson/office-english-deadlines-and-logistics',desc:'交期、物流与工作安排表达。',role:'交期物流'},
+ accentMix:{title:'Easy English · 陌生街访 / 多说话者素材',url:'https://www.youtube.com/@EasyEnglishVideos',desc:'从官方频道选一段未听过的素材，不提前看标题或字幕。',role:'结项测试'}
+};
+function vtask(day,title,topic,video,start,end,goal,output,level='核心训练'){return {day,title,topic,video,start,end,goal,output,level};}
+const tasks=[
+vtask(1,'起点测试：Slow English 第1段','可理解性输入','slow',0,180,'不看字幕听00:00–03:00，抓住主题和主要意思。录一段60秒复述，作为基准。','回答：What is this conversation mainly about?','起点测试'),
+vtask(2,'Slow English 第2段','声音与意思','slow',180,360,'学习03:00–06:00。先无字幕听两遍，再用英文字幕核对1–2处漏听。','用英语说出这一段的两个要点。'),
+vtask(3,'Slow English 第3段','声音辨认','slow',360,540,'学习06:00–09:00。留意连读、弱读和停顿，不逐词查字典。','挑一句跟读3次，再用自己的话解释。'),
+vtask(4,'VOA：Budget Cuts','中级美式英语','voaBudget',null,null,'从VOA Level 2 Lesson 1听3–5分钟。先听视频，再核对页面文字稿和测验。','用英语说清楚会议为何召开、员工担心什么。'),
+vtask(5,'Easy English：Work 对话前半段','真实职场口语','easyWork',0,270,'学习00:00–04:30。第一次不看字幕，第二次用英文字幕确认信息。','复述一位说话者的工作情况或观点。'),
+vtask(6,'Slow English：后半段 + 全段回听','输入巩固','slow',540,764,'学习09:00–12:44；再完整回听一次。只记录仍影响理解的1–2处。','总结整段主旨，并说出一个新表达。','巩固关'),
+vtask(7,'周 Boss：陌生对话测试','周复盘','easyStreet',null,null,'从Easy English官方频道选一段没听过的街访，听90秒，不看字幕。','说出主题、至少两个细节；对照Day 1记录进步。','Boss挑战'),
+vtask(8,'Volka：Comprehensible Input 第1段','直接理解','easy',0,270,'学习00:00–04:30。依靠画面和上下文理解，不急着查词。','不看字幕，用简单英语描述发生了什么。'),
+vtask(9,'Easy English：电话对话前半段','无画面听力','easyPhone',0,240,'学习00:00–04:00。电话对话没有画面辅助，重点听人物关系、目的和下一步。','回答：Who is calling, why, and what happens next?'),
+vtask(10,'Business English Podcast：谈判第1段','商务谈判输入','bepNeg',0,337,'学习00:00–05:37。注意如何提出条件、询问对方需求，而不只是记短语。','用英语说出谈判双方各自想得到什么。'),
+vtask(11,'Business English Pod：Negotiating Terms','条款与条件','bizpodTerms',null,null,'打开BEP 358页面，听一段3–5分钟音频；重点听价格、交付、质量与让步条件。','模拟客户问：Can you improve the price and delivery terms?'),
+vtask(12,'VOA：The Interview','中级美式英语','voaInterview',null,null,'学习Level 2 Lesson 2的3–5分钟；先听后核对文字稿，留意自然回应和追问。','用英语回答：What makes a good colleague?'),
+vtask(13,'Volka：Comprehensible Input 第2段','输入转表达','easy',270,540,'学习04:30–09:00。核对少量关键词后关字幕重听。','从视频中选2个表达，分别换成生活和工作情境。'),
+vtask(14,'周 Boss：客户压价即兴回应','周复盘','bepNeg',337,622,'听05:37–10:22的价格谈判场景，先听对方立场，再回应。','即兴回答：Your competitor is cheaper. Can you match the price?','Boss挑战'),
+vtask(15,'Easy English：Work 对话后半段','真实英国英语','easyWork',270,568,'学习04:30–09:28。重点听自然回应、语气和句子连接。','讲出你会如何介绍自己的工作。'),
+vtask(16,'Easy English：电话对话后半段','电话听力','easyPhone',240,480,'学习04:00–08:00。注意没有视觉提示时，如何通过关键词理解对方。','模拟电话：确认报价有效期或交货日期。'),
+vtask(17,'Volka：双人真实对话第1段','说话者切换','real',0,240,'学习00:00–04:00。每次换人说话时，判断谁在表达观点、谁在回应。','分别总结两位说话者的主要意思。'),
+vtask(18,'Easy English：陌生街访','真实口音适应','easyStreet',null,null,'从官方频道选一段未练过的街访，听2–3分钟。先抓主线，再查看英文字幕。','挑一位受访者的观点，用英语复述。'),
+vtask(19,'VOA Learning English Podcast','美式英语听力热身','voaPodcast',null,null,'从VOA Podcast页面选择一则自己感兴趣的短新闻/故事，听3–5分钟。它语速较慢，今天重点放在直接理解，不追求难度。','口头说出事件、原因和一个细节。'),
+vtask(20,'Volka：双人真实对话第2段','自然语流','real',240,480,'学习04:00–08:00。留意短回应、打断、停顿和观点衔接。','用英语接着对话主题表达自己的观点。'),
+vtask(21,'周 Boss：陌生说话者测试','口音复盘','accentMix',null,null,'选择一个完全没练过的说话者，听90–120秒，不看字幕。','复述主题、关键事实和说话者态度；记录听力得分。','Boss挑战'),
+vtask(22,'Production English：质量与缺陷','光伏制造英语','bepProd',0,435,'学习00:00–07:15。重点听defect、out of spec、within tolerance、rework等词如何放进句子。','向客户解释发现质量问题后会怎样调查和处理。'),
+vtask(23,'Production English：交期与停线','供应链英语','bepProd',435,778,'学习07:15–12:58。重点听lead time、downtime、bottleneck、buffer。','解释原材料延迟可能如何影响组件交期。'),
+vtask(24,'Business English Podcast：价格与交期谈判','客户谈判','bepNeg',622,1154,'回听10:22–19:14，关注如何处理紧迫交期与供应商大额订单。','角色扮演：客户要求降价并提前交货。'),
+vtask(25,'Business English Pod：采购条款复练','条款与让步','bizpodTerms',null,null,'再听BEP 358的另一段3–5分钟内容。注意交付、质量、处罚和折中方案。','用If you can..., we can...提出一个有条件的让步。'),
+vtask(26,'BBC：Client Management','客户关系','bbcClient',null,null,'先无字幕听一段，再核对文字稿。关注确认需求、澄清问题和给出解决方案。','模拟客户不满意，先复述对方问题，再提出下一步。'),
+vtask(27,'VOA：English on the Job','职场英语补充','voaJob',null,null,'打开VOA English on the Job系列，选一集听3–5分钟。重点听职场交接、询问与回应。','总结一个可直接用于工作交流的表达。'),
+vtask(28,'Easy English：电话沟通 + 商务迁移','电话实战','easyPhone',480,729,'学习08:00–12:09；听完后关闭字幕，复听关键部分。','模拟电话：确认客户需求、数量、交期，并复述确认。'),
+vtask(29,'BBC：Deadlines and Logistics','交期与物流','bbcLogistics',null,null,'听一段3–5分钟材料，关注截止日期、物流安排、风险和替代方案。','向客户解释交期变化及可行的下一步。'),
+vtask(30,'最终 Boss：陌生材料听懂并回应','结项测试','accentMix',null,null,'选择一段未练过的90–120秒英语音频，单遍无字幕听；按Day 1同一标准评分。','录制90秒即兴回答，与Day 1录音对比。','最终Boss')
+];
+const weekInfo=[
+{title:'第一周｜可理解输入打底',prompt:'你是英语听力考官。请给我一段约90秒、B1难度、自然但清晰的日常/职场英语音频式对话（不要先给文本）。我听完后用英语或中文回答：主题、说话者目的、3个关键细节。一次只问一个问题。随后让我用英语复述45秒。最后按听力理解、细节准确、复述清晰度各10分评分，指出最多3个问题，并给我一次重试机会。不要提前展示答案。',desc:'以Volka建立声音—意义联系，再加入Easy English真实工作对话和VOA中级美式英语。',focus:'听懂主线与基本细节',boss:'陌生材料小测',bossDesc:'使用没练过的Easy English街访，抓主题和细节；获得10 XP。'},
+{title:'第二周｜从听懂到会回应',prompt:'你是一位菲律宾/国际市场光伏组件客户，我是Runergy海外销售。进行价格谈判角色扮演：先问我的报价和交期，再提出比我报价低的竞争对手价格，追问为什么选Runergy，并继续提出一个付款条件要求。每次只说一句或提出一个问题，等我回答后再追问。不要帮我回答。结束后按理解、回应速度、谈判策略、表达自然度各10分评分，给出更自然的表达并让我重试。目标B1–B2。',desc:'把可理解输入迁移到电话、谈判和职场沟通，开始练习即时回答。',focus:'复述、电话、价格与条款',boss:'客户压价即兴回应',bossDesc:'听懂谈判场景后，不预先写答案，完成一段客户压价回应；获得10 XP。'},
+{title:'第三周｜真实说话者与口音适应',prompt:'你是英语口语与听力教练。请模拟一位我不熟悉的国际客户（可选择菲律宾、印度、巴基斯坦、韩国或东南亚英语使用者的自然表达特点，但不要夸张模仿口音）。先进行2分钟自然对话，主题为订单进度/物流/产品规格。使用正常语速和真实口语表达，每次只说一轮。对话后检查我是否听错数字、日期、条件和意图；再进行5轮追问。最后评分：听懂要点、细节准确、澄清能力、即时回应，各10分。',desc:'用Easy English街访、电话对话和双人交流更换说话者；VOA慢速内容只作辅助。',focus:'多说话者与连续理解',boss:'陌生说话者测试',bossDesc:'使用从未练过的说话者进行90–120秒测试；获得10 XP。'},
+{title:'第四周｜光伏商务实战迁移',prompt:'你是一个海外光伏项目客户，进行10分钟Runergy组件商务模拟。场景依次涉及：产品规格（TOPCon、双玻、功率）、报价与竞争对手压价、付款条件（TT/LC/账期）、生产交期与船期、质量/质保顾虑。请自然地连续追问，不要提前给我问题或答案，每次只说一轮。结束后按听力理解、专业表达、谈判逻辑、流畅度、应变能力各10分评分。总分达到70/100算通过；指出最需要改善的3点，并让我针对薄弱点再挑战一次。',desc:'加入工厂生产、质量、lead time、价格谈判、客户管理和物流素材，把听力转成销售表达。',focus:'行业语言与多轮客户交流',boss:'商务实战 + 最终测试',bossDesc:'完成工厂质量、客户压价、交期物流模拟，再做陌生材料结项测试；获得10 XP。'}
+];
+const xpItems=[{id:'listen',label:'可理解输入',desc:'无字幕听完当天片段，抓住主线。',xp:3},{id:'check',label:'字幕核对',desc:'英文字幕核对1–2处漏听，再关字幕重听。',xp:2},{id:'speak',label:'开口输出',desc:'跟读并复述 / 回答至少30–60秒。',xp:3},{id:'enjoy',label:'兴趣输入',desc:'额外轻松看5分钟喜欢的英语内容，不暂停、不查词。',xp:2}];
+const STORE='englishQuest30_v3';
+let state={startDate:null,checks:{},boss:{},scores:{},extra:{},selectedWeek:0,selectedDay:1};
+function localYMD(d=new Date()){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function parseLocalYMD(s){const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d,12,0,0,0)}
+function dayDiff(a,b){const [ay,am,ad]=a.split('-').map(Number),[by,bm,bd]=b.split('-').map(Number);return Math.round((Date.UTC(ay,am-1,ad)-Date.UTC(by,bm-1,bd))/86400000)}
+function todayNumber(){return dayDiff(localYMD(),state.startDate)+1}
+function dateForDay(n){const d=parseLocalYMD(state.startDate);d.setDate(d.getDate()+n-1);return d}
+function fmtDate(d,short=false){return new Intl.DateTimeFormat('zh-CN',short?{month:'numeric',day:'numeric'}:{year:'numeric',month:'long',day:'numeric',weekday:'short'}).format(d)}
+function load(){try{const v=JSON.parse(localStorage.getItem(STORE)||'{}');state={...state,...v};}catch(e){}if(!state.startDate)state.startDate=localYMD();const n=todayNumber();state.selectedWeek=n>=1&&n<=30?Math.floor((n-1)/7):3;state.selectedDay=n>=1&&n<=30?n:30;save();}
+function save(){try{localStorage.setItem(STORE,JSON.stringify(state))}catch(e){toast('浏览器无法保存数据，请使用进度备份。')}}
+function xpForDay(n){const o=state.checks[n]||{};return xpItems.reduce((sum,x)=>sum+(o[x.id]?x.xp:0),0)}
+function isDayDone(n){return xpForDay(n)>=6}
+function completedCount(){return Array.from({length:30},(_,i)=>i+1).filter(isDayDone).length}
+function totalXP(){let total=0;for(let i=1;i<=30;i++){total+=xpForDay(i);total+=Math.min(6,Object.values(state.extra?.[i]||{}).filter(Boolean).length*2)}for(let w=0;w<4;w++)if(state.boss[w])total+=10;return total}
+function streak(){const today=todayNumber();let n=(today>=1&&today<=30&&isDayDone(today))?today:Math.min(today-1,30);let c=0;while(n>=1&&isDayDone(n)){c++;n--;}return c}
+const levels=[{min:0,name:'Lv.1 起步者'},{min:50,name:'Lv.2 听力探索者'},{min:110,name:'Lv.3 跟读练习者'},{min:180,name:'Lv.4 自主表达者'},{min:260,name:'Lv.5 商务沟通者'}];
+function levelNow(){const xp=totalXP();return [...levels].reverse().find(x=>xp>=x.min)||levels[0]}
+function toast(message){const el=document.getElementById('toast');el.textContent=message;el.classList.add('show');clearTimeout(window.__toastTimer);window.__toastTimer=setTimeout(()=>el.classList.remove('show'),2300)}
+function updateHeader(){const now=new Date(),n=todayNumber(),valid=n>=1&&n<=30;document.getElementById('localDateText').textContent=fmtDate(now);document.getElementById('timezoneText').textContent='本地时区：'+(Intl.DateTimeFormat().resolvedOptions().timeZone||'设备时间');document.getElementById('totalXp').textContent=totalXP()+' XP';document.getElementById('completedText').textContent=completedCount()+' / 30';document.getElementById('streakText').textContent=streak()+' 天';document.getElementById('levelText').textContent=levelNow().name;const pct=Math.round(completedCount()/30*100);document.getElementById('overallLabel').textContent=pct+'%';document.getElementById('overallBar').style.width=pct+'%';if(valid){const t=tasks[n-1];document.getElementById('todayTitle').textContent='Day '+n+' · '+t.title;document.getElementById('todaySubtitle').textContent=fmtDate(now)+' · '+(isDayDone(n)?'今日已通关，继续保持！':'今日关卡等待挑战');}else if(n>30){document.getElementById('todayTitle').textContent='30天挑战已完成';document.getElementById('todaySubtitle').textContent='可以回顾学习记录，或重新开启一轮挑战。';}else{document.getElementById('todayTitle').textContent='挑战尚未开始';document.getElementById('todaySubtitle').textContent='请调整开始日期，或将今天设为Day 1。'}document.getElementById('startDateInput').value=state.startDate;}
+function selectWeek(w){state.selectedWeek=w;const n=todayNumber(),start=w===0?1:w*7+1,end=w===3?30:(w+1)*7;state.selectedDay=n>=start&&n<=end?n:start;save();render();}
+function selectDay(n){state.selectedDay=n;save();renderWeek();}
+function render(){updateHeader();document.querySelectorAll('.week-tab').forEach((el,i)=>el.classList.toggle('active',i===state.selectedWeek));renderWeek();}
+function renderWeek(){const w=state.selectedWeek,info=weekInfo[w],start=w===0?1:w*7+1,end=w===3?30:(w+1)*7,weekDays=tasks.filter(t=>t.day>=start&&t.day<=end),done=weekDays.filter(t=>isDayDone(t.day)).length;document.getElementById('weekTitle').textContent=info.title;document.getElementById('weekDesc').textContent=info.desc;document.getElementById('weekProgressText').textContent=done+' / '+weekDays.length;document.getElementById('weekProgressBar').style.width=(done/weekDays.length*100)+'%';document.getElementById('dayList').innerHTML=weekDays.map(t=>{const n=t.day,cur=todayNumber(),selected=n===state.selectedDay,isToday=n===cur,complete=isDayDone(n),date=fmtDate(dateForDay(n),true),status=complete?'已通关':isToday?'今天':'待挑战';return `<button class="day-card ${selected?'selected':''} ${isToday?'today':''} ${complete?'complete':''}" data-day="${n}"><span class="day-number">${complete?'✓':String(n).padStart(2,'0')}</span><span class="day-info"><b>Day ${n} · ${escapeHTML(t.title)}</b><small>${date} · ${escapeHTML(t.topic)}</small></span><span class="day-status ${complete?'done':isToday?'now':''}">${status}</span></button>`}).join('');document.querySelectorAll('[data-day]').forEach(el=>el.addEventListener('click',()=>selectDay(Number(el.dataset.day))));renderDetail(state.selectedDay);document.getElementById('bossTitle').textContent='本周 BOSS：'+info.boss;document.getElementById('bossDesc').textContent=info.bossDesc;document.getElementById('bossPrompt').value=info.prompt;document.getElementById('bossScore').value=state.scores[w]??'';document.getElementById('bossStatus').textContent=state.boss[w]?'已通关 · +10 XP':(state.scores[w]!==undefined?'已记录评分':'尚未挑战');document.getElementById('bossStatus').className='pill '+(state.boss[w]?'green':'');document.getElementById('copyBossPrompt').onclick=()=>{navigator.clipboard?.writeText(info.prompt).then(()=>toast('挑战提示词已复制，打开ChatGPT即可开始。')).catch(()=>{document.getElementById('bossPrompt').select();toast('请手动复制文本框中的提示词。')})};document.getElementById('saveBossResult').onclick=()=>{const v=Number(document.getElementById('bossScore').value);if(!Number.isFinite(v)||v<7||v>10){toast('请先完成对练，并录入7–10分的评分；未达标可重试。');return}state.scores[w]=v;state.boss[w]=true;save();render();toast('BOSS通关！获得10 XP。')};}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function segUrl(v,start){if(start===null||start===undefined)return v.url;if(v.url.includes('youtube.com/watch'))return v.url+(v.url.includes('?')?'&':'?')+'t='+start+'s';return v.url}
+function timeCode(s){if(s===null||s===undefined)return '视频后半段 / 完整素材';const m=Math.floor(s/60),sec=s%60;return String(m).padStart(2,'0')+':'+String(sec).padStart(2,'0')}
+function resourceDetail(t){const v=videos[t.video];const segmentText=t.start===null?'页面/视频中自行选取3–5分钟':timeCode(t.start)+' – '+(t.end===null?'视频结束':timeCode(t.end));const url=segUrl(v,t.start);return `<div class="resource-card"><div><b>${escapeHTML(v.title)}</b><small>${escapeHTML(segmentText)} · ${escapeHTML(v.role||'学习素材')} · ${escapeHTML(v.desc)}</small></div><a class="btn" href="${url}" target="_blank" rel="noopener">打开素材 ↗</a></div>`}
+function renderDetail(n){const t=tasks[n-1];if(!t){document.getElementById('dayDetail').innerHTML='<div class="empty">未找到关卡。</div>';return}const w=Math.floor((n-1)/7),current=todayNumber()===n,xp=xpForDay(n),done=isDayDone(n),checks=state.checks[n]||{};const status=done?'已通关':current?'今日任务':'可提前练习';const objective=`${t.goal} ${t.output?'开口任务：'+t.output:''}`;const checklist=xpItems.map(x=>`<label class="check-row"><input type="checkbox" data-check="${x.id}" ${checks[x.id]?'checked':''}><span><b>${x.label}</b><small>${x.desc}</small></span><span class="xp-label">+${x.xp} XP</span></label>`).join('');document.getElementById('dayDetail').innerHTML=`<div class="detail-top"><div><div class="detail-kicker">WEEK ${String(w+1).padStart(2,'0')} · DAY ${String(n).padStart(2,'0')}</div><h3>${escapeHTML(t.title)}</h3><div class="detail-sub">${fmtDate(dateForDay(n))} · ${escapeHTML(t.topic)}</div></div><span class="pill ${done?'green':current?'gold':''}">${status}</span></div><div class="objective"><b>本关目标</b><br>${escapeHTML(objective)}</div><div class="detail-grid"><div class="mini-card"><h4>建议时长</h4><p>20–30分钟；最低完成可缩短为5分钟。</p></div><div class="mini-card"><h4>难度定位</h4><p>${escapeHTML(t.level)} · 能听懂主线即可，不要求逐字听写。</p></div></div>${resourceDetail(t)}<div class="checklist"><h4>今日主线任务 · 累计6 XP即可通关</h4>${checklist}</div><div class="extra-box"><h4>⚡ 额外加练 · 有时间再挑战（不影响主线）</h4><p class="tip">任选项目，每项+2 XP；每天额外经验最多6 XP。建议总学习时间充裕时再做，不必补做。</p>${[{id:'extraListen',label:'听力加练：换一个新说话者，听3–5分钟，不看字幕，记下3个要点。'},{id:'extraShadow',label:'跟读加练：挑选30–60秒音频，模仿重音、连读和语调，录音对比。'},{id:'extraSpeak',label:'口语加练：围绕今天主题即兴说2分钟，尽量不写稿。'},{id:'extraBusiness',label:'商务迁移：把今天学到的2个表达改写成光伏客户沟通句子。'}].map(x=>`<label class="extra-item"><input type="checkbox" data-extra="${x.id}" ${(state.extra?.[n]||{})[x.id]?'checked':''}><span>${x.label}</span><b class="extra-xp">+2 XP</b></label>`).join('')}</div><div class="day-xp"><div><span class="detail-sub">本关经验值</span><br><strong id="dayXpValue">${xp} / 10 XP</strong></div><span class="pill ${done?'green':'gold'}" id="dayStatusPill">${done?'关卡已通关':'再获得 '+Math.max(0,6-xp)+' XP 即可通关'}</span></div><div class="bar" style="margin-top:8px"><i id="dayXpBar" style="width:${xp*10}%;background:${done?'#238365':'#bd8732'}"></i></div><p class="tip">提示：不必每个表达都查明白。如果大意清楚，就继续听；只核对真正影响理解的地方。漏练一天不需要补双倍，直接按今天的日期继续。</p>`;document.querySelectorAll('[data-check]').forEach(el=>el.addEventListener('change',()=>{const wasDone=isDayDone(n);if(!state.checks[n])state.checks[n]={};state.checks[n][el.dataset.check]=el.checked;save();const newXp=xpForDay(n),isDone=isDayDone(n);document.getElementById('dayXpValue').textContent=newXp+' / 10 XP';document.getElementById('dayStatusPill').textContent=isDone?'关卡已通关':'再获得 '+Math.max(0,6-newXp)+' XP 即可通关';document.getElementById('dayStatusPill').className='pill '+(isDone?'green':'gold');document.getElementById('dayXpBar').style.width=(newXp*10)+'%';document.getElementById('dayXpBar').style.background=isDone?'#238365':'#bd8732';renderHeaderOnly();renderWeekListOnly();if(!wasDone&&isDone)toast('关卡通关！你已获得本关经验值。');}));document.querySelectorAll('[data-extra]').forEach(el=>el.addEventListener('change',()=>{if(!state.extra)state.extra={};if(!state.extra[n])state.extra[n]={};state.extra[n][el.dataset.extra]=el.checked;save();renderHeaderOnly();toast('额外训练记录已更新。')}));}
+function renderHeaderOnly(){updateHeader()}
+function renderWeekListOnly(){const w=state.selectedWeek,start=w===0?1:w*7+1,end=w===3?30:(w+1)*7,weekDays=tasks.filter(t=>t.day>=start&&t.day<=end),done=weekDays.filter(t=>isDayDone(t.day)).length;document.getElementById('weekProgressText').textContent=done+' / '+weekDays.length;document.getElementById('weekProgressBar').style.width=(done/weekDays.length*100)+'%';document.querySelectorAll('[data-day]').forEach(el=>{const n=Number(el.dataset.day),complete=isDayDone(n);el.classList.toggle('complete',complete);const num=el.querySelector('.day-number'),status=el.querySelector('.day-status');num.textContent=complete?'✓':String(n).padStart(2,'0');status.textContent=complete?'已通关':n===todayNumber()?'今天':'待挑战';status.className='day-status '+(complete?'done':n===todayNumber()?'now':'')})}
+function goToday(){const n=todayNumber();if(n>=1&&n<=30){state.selectedWeek=Math.floor((n-1)/7);state.selectedDay=n;save();render();document.getElementById('weekTitle').scrollIntoView({behavior:'smooth',block:'start'})}else{toast(n>30?'30天计划已结束，可在设置中开启新一轮。':'请检查计划开始日期。')}}
+function exportProgress(){const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='english-quest-progress-'+localYMD()+'.json';a.click();URL.revokeObjectURL(a.href);toast('进度备份文件已生成。')}
+function importProgress(file){const reader=new FileReader();reader.onload=()=>{try{const incoming=JSON.parse(reader.result);if(!incoming.startDate||!incoming.checks)throw new Error('invalid');state={...state,...incoming};save();render();toast('进度恢复成功。')}catch(e){toast('文件格式不正确，无法恢复。')}};reader.readAsText(file)}
+function applyStartDate(){const val=document.getElementById('startDateInput').value;if(!val){toast('请选择有效日期。');return}if(!confirm('确定将 '+val+' 设置为 Day 1 日期吗？已有打卡记录会保留，但每日对应的日期会改变。'))return;state.startDate=val;const n=todayNumber();state.selectedWeek=n>=1&&n<=30?Math.floor((n-1)/7):0;state.selectedDay=n>=1&&n<=30?n:1;save();render();toast('开始日期已更新，今日关卡已重新对应。')}
+function resetPlan(){if(!confirm('确定重置30天计划吗？所有打卡、经验值、Boss记录和分数都会清空，并从今天重新开始。'))return;state={startDate:localYMD(),checks:{},boss:{},scores:{},extra:{},selectedWeek:0,selectedDay:1};save();render();toast('新一轮挑战开始！今天是 Day 1。')}
+// Events
+document.querySelectorAll('.week-tab').forEach(el=>el.addEventListener('click',()=>selectWeek(Number(el.dataset.week))));document.getElementById('goTodayBtn').addEventListener('click',goToday);document.getElementById('exportBtn').addEventListener('click',exportProgress);document.getElementById('importBtn').addEventListener('click',()=>document.getElementById('importFile').click());document.getElementById('importFile').addEventListener('change',e=>{if(e.target.files[0])importProgress(e.target.files[0]);e.target.value=''});document.getElementById('saveStartDate').addEventListener('click',applyStartDate);document.getElementById('resetPlan').addEventListener('click',resetPlan);
+load();render();
+// Re-check the device's local date when the page returns to the foreground or the day changes.
+let shownDate=localYMD();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&localYMD()!==shownDate){shownDate=localYMD();const n=todayNumber();if(n>=1&&n<=30){state.selectedWeek=Math.floor((n-1)/7);state.selectedDay=n;save()}render();toast('日期已更新，今日关卡已切换。')}});setInterval(()=>{if(localYMD()!==shownDate){shownDate=localYMD();const n=todayNumber();if(n>=1&&n<=30){state.selectedWeek=Math.floor((n-1)/7);state.selectedDay=n;save()}render();}},60000);
+// PWA install prompt (available when served from HTTPS or localhost).
+let deferredPrompt=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;document.getElementById('installBtn').hidden=false});document.getElementById('installBtn').addEventListener('click',async()=>{if(!deferredPrompt){toast('若未出现安装提示，请使用浏览器菜单中的“安装应用 / 添加到主屏幕”。');return}deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;document.getElementById('installBtn').hidden=true});
+if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}))}
+</script>
+</body>
+</html>
